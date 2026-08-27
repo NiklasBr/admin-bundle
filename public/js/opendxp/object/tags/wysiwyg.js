@@ -12,9 +12,7 @@
  */
 
 opendxp.registerNS("opendxp.object.tags.wysiwyg");
-/**
- * @private
- */
+
 opendxp.object.tags.wysiwyg = Class.create(opendxp.object.tags.abstract, {
 
     type: "wysiwyg",
