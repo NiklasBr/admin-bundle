@@ -12,9 +12,7 @@
  */
 
 opendxp.registerNS("opendxp.document.editables.wysiwyg");
-/**
- * @private
- */
+
 opendxp.document.editables.wysiwyg = Class.create(opendxp.document.editable, {
 
     type: "wysiwyg",
